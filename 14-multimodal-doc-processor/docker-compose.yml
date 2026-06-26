@@ -1,0 +1,12 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    command: python src/main.py
+  ui:
+    build: .
+    ports: ["8501:8501"]
+    env_file: .env
+    command: streamlit run src/dashboard.py --server.port 8501

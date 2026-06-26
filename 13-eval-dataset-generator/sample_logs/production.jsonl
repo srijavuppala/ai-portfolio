@@ -1,0 +1,6 @@
+{"ts":"2024-01-01T10:00:00","user_id":"u1","model":"gpt-4o-mini","prompt":"Summarize this quarterly report","response":"Q4 revenue grew 15%...","latency_ms":450,"feedback":-1,"error":null}
+{"ts":"2024-01-01T10:01:00","user_id":"u2","model":"gpt-4o-mini","prompt":"What is 2+2?","response":"4","latency_ms":200,"feedback":1,"error":null}
+{"ts":"2024-01-01T10:02:00","user_id":"u3","model":"gpt-4o-mini","prompt":"Translate to French: Hello world","response":"Bonjour le monde","latency_ms":300,"feedback":1,"error":null}
+{"ts":"2024-01-01T10:03:00","user_id":"u4","model":"gpt-4o-mini","prompt":"Is the CEO of Apple also the CEO of Microsoft?","response":"Yes, they share the same CEO.","latency_ms":400,"feedback":-1,"error":null}
+{"ts":"2024-01-01T10:04:00","user_id":"u5","model":"gpt-4o-mini","prompt":"Write a poem about quantum computing in iambic pentameter with exactly 14 lines","response":"Silicon dreams...","latency_ms":1200,"feedback":0,"error":null}
+{"ts":"2024-01-01T10:05:00","user_id":"u6","model":"gpt-4o-mini","prompt":"","response":"","latency_ms":100,"feedback":0,"error":"empty_prompt"}

@@ -1,0 +1,2 @@
+Invoice #12345 from Acme Corp. Amount due: $5,000 for software licenses. Payment terms: Net 30.
+Contact: John Doe (john@acme.com). Due date: 2024-02-15.

@@ -1,0 +1,2 @@
+{"instruction": "Classify this customer email", "input": "I can't log into my account", "output": "Category: account\nSummary: Customer unable to access their account."}
+{"instruction": "Classify this customer email", "input": "The API is returning 500 errors", "output": "Category: technical\nSummary: User reports API server errors."}

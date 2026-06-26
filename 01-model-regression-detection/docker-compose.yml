@@ -1,0 +1,19 @@
+version: "3.9"
+services:
+  eval:
+    build: .
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - SLACK_WEBHOOK_URL=${SLACK_WEBHOOK_URL}
+    volumes:
+      - ./eval_results.db:/app/eval_results.db
+    command: python src/eval_runner.py
+
+  dashboard:
+    build: .
+    ports: ["8501:8501"]
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      - ./eval_results.db:/app/eval_results.db
+    command: streamlit run src/dashboard.py --server.port 8501

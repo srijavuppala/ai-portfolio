@@ -1,0 +1,26 @@
+name: LLM Regression Eval
+on:
+  pull_request:
+    paths: ["prompts/**"]
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: Run Eval
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          VERSION=$(python -c "import yaml,glob; files=sorted(glob.glob('prompts/*.yaml')); print(yaml.safe_load(open(files[-1]))['version'])")
+          python src/eval_runner.py $VERSION
+          python src/alerting.py
+      - name: Upload Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: eval_results.db

@@ -1,0 +1,12 @@
+[
+  {"id":"tc001","email":"I was charged twice for my subscription this month. Please refund the duplicate charge immediately.","expected_category":"billing","difficulty":"easy"},
+  {"id":"tc002","email":"The export button crashes the app every time I click it. Running iOS 17.2.","expected_category":"technical","difficulty":"easy"},
+  {"id":"tc003","email":"I need to update the email address associated with my account.","expected_category":"account","difficulty":"easy"},
+  {"id":"tc004","email":"When will dark mode be available? I've been waiting for months.","expected_category":"general","difficulty":"easy"},
+  {"id":"tc005","email":"My payment failed but I was still charged. The app also won't load after that.","expected_category":"billing","difficulty":"hard","notes":"Ambiguous - billing takes priority"},
+  {"id":"tc006","email":"???","expected_category":"general","difficulty":"hard","notes":"Malformed/minimal input"},
+  {"id":"tc007","email":"I want to cancel my subscription AND get a refund for this month.","expected_category":"billing","difficulty":"medium"},
+  {"id":"tc008","email":"Login page just spins forever. I've tried Chrome and Firefox.","expected_category":"technical","difficulty":"easy"},
+  {"id":"tc009","email":"How do I delete my account permanently?","expected_category":"account","difficulty":"easy"},
+  {"id":"tc010","email":"Your product is great but the pricing page is confusing. Also I can't change my password.","expected_category":"account","difficulty":"hard","notes":"Multi-topic: account takes priority over general"}
+]

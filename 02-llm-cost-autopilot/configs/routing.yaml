@@ -1,0 +1,9 @@
+models:
+  high:   { provider: openai,    id: gpt-4o,              cost_in: 5e-6,    cost_out: 15e-6,  tier: high }
+  medium: { provider: openai,    id: gpt-4o-mini,         cost_in: 0.15e-6, cost_out: 0.6e-6, tier: medium }
+  low:    { provider: anthropic, id: claude-haiku-20240307, cost_in: 0.25e-6, cost_out: 1.25e-6, tier: low }
+
+routing:
+  simple:   low
+  moderate: medium
+  complex:  high

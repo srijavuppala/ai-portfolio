@@ -1,0 +1,17 @@
+version: "1.0"
+timestamp: "2024-01-01T00:00:00Z"
+description: "Baseline email classifier"
+system_prompt: |
+  You are a customer support email classifier.
+  Classify the email into exactly one of these categories:
+  - billing: payment issues, charges, refunds, subscriptions
+  - technical: bugs, errors, app not working, performance
+  - account: login, password, profile, settings
+  - general: questions, feedback, feature requests
+
+  Return a JSON object with:
+  {
+    "category": "<one of: billing|technical|account|general>",
+    "summary": "<one sentence summary>",
+    "confidence": <float 0.0-1.0>
+  }

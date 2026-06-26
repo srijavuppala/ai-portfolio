@@ -1,0 +1,2 @@
+version: "1.0"; description: "Baseline summarizer"
+template: "Summarize the following text in 2-3 sentences:\n\n{{text}}"

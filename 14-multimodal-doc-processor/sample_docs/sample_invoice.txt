@@ -1,0 +1,27 @@
+INVOICE
+
+Invoice Number: INV-2024-001
+Date: January 15, 2024
+Due Date: February 14, 2024
+
+FROM:
+Acme Software Corp
+123 Tech Street
+San Francisco, CA 94102
+
+TO:
+TechStartup Inc
+456 Innovation Ave
+Austin, TX 78701
+
+ITEMS:
+1. Software License (Enterprise) - 12 months  $12,000.00
+2. Implementation Services - 40 hours @ $150/hr  $6,000.00
+3. Support & Maintenance - Annual  $2,400.00
+
+                              Subtotal: $20,400.00
+                                   Tax (8.5%): $1,734.00
+                              TOTAL DUE: $22,134.00
+
+Payment Terms: Net 30
+Bank: First Tech Bank | Account: 123456789 | Routing: 987654321

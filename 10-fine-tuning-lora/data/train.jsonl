@@ -1,0 +1,5 @@
+{"instruction": "Classify this customer email", "input": "I was charged twice for my subscription", "output": "Category: billing\nSummary: Customer reports duplicate charge on subscription."}
+{"instruction": "Classify this customer email", "input": "The app keeps crashing when I export data", "output": "Category: technical\nSummary: User experiences app crash during data export."}
+{"instruction": "Classify this customer email", "input": "How do I change my account email?", "output": "Category: account\nSummary: Customer wants to update their account email address."}
+{"instruction": "Classify this customer email", "input": "When will you add dark mode?", "output": "Category: general\nSummary: User requesting dark mode feature."}
+{"instruction": "Classify this customer email", "input": "My payment failed but I was still charged", "output": "Category: billing\nSummary: Customer reports failed payment with unexpected charge."}
