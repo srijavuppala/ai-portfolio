@@ -79,5 +79,42 @@ All teams point at the gateway instead of OpenAI. One `config/teams.yaml` contro
 
 ---
 
+## 🚀 Making These Projects Resume-Worthy
+
+See **[RESUME_WORTHINESS_GUIDE.md](RESUME_WORTHINESS_GUIDE.md)** for a comprehensive plan to take these projects from "good tutorial code" to **production-grade, interview-ready portfolio pieces**.
+
+**What the guide covers:**
+- 3-tier impact framework (Must-Do → High Impact → Polish)
+- Top 5 projects to prioritize by interview ROI
+- Per-project specific recommendations with interview talking points
+- Copy-paste templates for: tests, CI/CD, architecture docs, benchmarks, and more
+- A 4-week implementation plan
+
+**Quick start:**
+```bash
+# Apply templates to any project in 30 seconds
+python apply_templates.py 01-model-regression-detection
+
+# Then edit pyproject.toml, tests/, Makefile, and run:
+make all  # format + lint + type-check + test
+```
+
+### Templates available in `templates/`:
+| Template | Purpose |
+|----------|---------|
+| `pyproject.toml` | Modern Python packaging + dev dependencies |
+| `tests/` | pytest suite with fixtures, mock patterns, parametrize examples |
+| `.github/workflows/ci.yml` | GitHub Actions: test + lint + type-check + build |
+| `Makefile` | Standard commands (`make test`, `make lint`, `make all`) |
+| `LICENSE` | MIT license |
+| `ARCHITECTURE.md` | Design decision records (ADRs) |
+| `CONTRIBUTING.md` | Contribution guidelines |
+| `PRODUCTION_READINESS.md` | Deployment checklist, runbooks, cost estimates |
+| `SECURITY.md` | Threat model, mitigation strategies |
+| `BENCHMARKS.md` | Performance comparison template |
+| `CHANGELOG.md` | Version history |
+| `GITHUB_PROFILE_README.md` | GitHub profile README template |
+
+---
+
 *Built as a portfolio for AI engineering roles. Each project is interview-ready with working code, architecture diagrams, and deployment guides.*
-# ai_portfolio
