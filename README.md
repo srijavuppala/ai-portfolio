@@ -80,3 +80,4 @@ All teams point at the gateway instead of OpenAI. One `config/teams.yaml` contro
 ---
 
 *Built as a portfolio for AI engineering roles. Each project is interview-ready with working code, architecture diagrams, and deployment guides.*
+# ai_portfolio
